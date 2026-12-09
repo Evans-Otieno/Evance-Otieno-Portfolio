@@ -1,0 +1,33 @@
+[
+  {
+    "title": "Digital Forensics Investigation",
+    "status": "Academic practical \u00b7 In progress",
+    "tools": [
+      "FTK Imager",
+      "Autopsy",
+      "Sleuth Kit"
+    ],
+    "summary": "Exploration of logical evidence-source selection and forensic imaging options, with file-system recognition and output limitations documented. No successful acquisition or findings are claimed."
+  },
+  {
+    "title": "Learning Website",
+    "status": "Web development project",
+    "tools": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "GitHub"
+    ],
+    "summary": "A learning-platform concept for organizing courses and educational resources."
+  },
+  {
+    "title": "Cafeteria Ordering Project",
+    "status": "Group frontend prototype",
+    "tools": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "summary": "A digital cafeteria interface prototype exploring menu presentation and ordering flow."
+  }
+]
